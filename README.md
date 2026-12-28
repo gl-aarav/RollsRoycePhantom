@@ -3,7 +3,7 @@
 A 3D model of the Rolls-Royce Phantom VIII Series II (black & gold spec) built in Blender 5.3.
 
 ## Progress
-- [ ] Hood shell
+- [ ] Hood shell (in progress)
 - [ ] Front & rear fenders
 - [ ] Doors & roof shell
 - [ ] Front bumper, grille & headlights
