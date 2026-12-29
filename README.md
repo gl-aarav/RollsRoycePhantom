@@ -4,7 +4,7 @@ A 3D model of the Rolls-Royce Phantom VIII Series II (black & gold spec) built i
 
 ## Progress
 - [x] Hood shell
-- [ ] Front & rear fenders
+- [x] Front & rear fenders
 - [ ] Doors & roof shell
 - [ ] Front bumper, grille & headlights
 - [ ] Rear bumper & taillights
