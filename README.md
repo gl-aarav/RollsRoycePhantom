@@ -6,7 +6,7 @@ A 3D model of the Rolls-Royce Phantom VIII Series II (black & gold spec) built i
 - [x] Hood shell
 - [x] Front & rear fenders (in progress)
 - [x] Doors & roof shell (in progress)
-- [ ] Front bumper, grille & headlights
+- [x] Front bumper, grille & headlights
 - [ ] Rear bumper & taillights
 - [ ] Wheels, tires & brakes
 - [ ] Spirit of Ecstasy
